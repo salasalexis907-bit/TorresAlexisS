@@ -8,7 +8,8 @@ import androidx.appcompat.app.AppCompatActivity
 class AboutActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        TODO("NOT IMPLEMENTED EXEMPTION")
+
+        // Show a simple TextView directly
         setContentView(TextView(this).apply {
             text = "This is the About screen (Explicit Intent Example)"
             textSize = 18f
